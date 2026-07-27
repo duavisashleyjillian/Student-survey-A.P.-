@@ -1,0 +1,327 @@
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Educational Webpage | Kontemporaryong Isyu</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Fredoka:wght@500&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#ffffff;
+color:#ffffff;
+}
+
+header{
+background:linear-gradient(135deg,#4f46e5,#7c3aed,#06b6d4);
+padding:50px 20px;
+text-align:center;
+}
+
+header h1{
+font-family:'Fredoka',cursive;
+font-size:50px;
+margin-bottom:10px;
+}
+
+header h3{
+font-weight:400;
+margin-bottom:15px;
+}
+
+header p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+}
+
+nav{
+background:#111827;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+padding:15px;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:8px 20px;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+transform:scale(1.1);
+}
+
+section{
+width:90%;
+max-width:1100px;
+margin:35px auto;
+background:#1f2937;
+padding:30px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+color:#38bdf8;
+font-family:'Fredoka',cursive;
+}
+
+img{
+width:100%;
+max-width:700px;
+display:block;
+margin:auto;
+border-radius:15px;
+}
+
+iframe{
+width:100%;
+height:400px;
+border:none;
+border-radius:15px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input{
+padding:12px;
+border:none;
+border-radius:8px;
+font-size:16px;
+}
+
+button{
+padding:12px;
+border:none;
+border-radius:8px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+background:#38bdf8;
+color:white;
+transition:.3s;
+}
+
+button:hover{
+background:#2563eb;
+}
+
+.quiz p{
+margin-top:20px;
+font-weight:bold;
+}
+
+.quiz label{
+display:block;
+margin-left:15px;
+margin-top:8px;
+}
+
+footer{
+background:#111827;
+text-align:center;
+padding:30px;
+margin-top:40px;
+line-height:2;
+}
+
+mark{
+background:yellow;
+color:black;
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+<h1>Educational Webpage</h1>
+<h3>Kontemporaryong Isyu</h3>
+<p>Welcome to our Educational Webpage! Tuklasin ang iba't ibang konsepto ng Kontemporaryong Isyu sa mas masaya at modernong paraan.</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#lesson">Lesson</a>
+<a href="#gallery">Gallery</a>
+<a href="#quiz">Quiz</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="lesson">
+<h2>Lesson</h2>
+
+<p>
+Ang <b>Kontemporaryong Isyu</b> ay mga <strong>mahahalagang pangyayari</strong> at suliraning nagaganap sa kasalukuyan. Mahalaga itong pag-aralan upang maging responsable at may kamalayang mamamayan.
+</p>
+
+<br>
+
+<p>
+Ang bawat tao ay may <i>tungkulin</i> at <em>pananagutan</em> sa lipunan. Ang pakikiisa sa paglutas ng mga suliranin ay nakatutulong sa pag-unlad ng bansa.
+</p>
+
+<br>
+
+<p>
+Ang <u>kultura</u> ay paraan ng pamumuhay ng mga tao. Binubuo ito ng materyal at hindi materyal na kultura tulad ng paniniwala at tradisyon.
+</p>
+
+<br>
+
+<p>
+Mahalagang maging <mark>mapanuri</mark> sa mga balitang nababasa sa internet upang maiwasan ang maling impormasyon.
+</p>
+
+<br>
+
+<p>
+Halimbawa ng text formatting:
+<small>Maliit na Teksto</small>,
+H<sub>2</sub>O,
+10<sup>2</sup>=100,
+<b>Bold</b>,
+<i>Italic</i>,
+<u>Underline</u>,
+<strong>Strong</strong>,
+<em>Emphasis</em>,
+<mark>Marked</mark>.
+</p>
+
+</section>
+
+<section id="gallery">
+<h2>Educational Image</h2>
+
+<img src="https://i.imgur.com/LAI9ntF.jpeg" alt="Educational Image">
+
+</section>
+
+<section>
+<h2>Educational Video</h2>
+
+<iframe
+width="100%"
+height="400"
+src="https://www.youtube.com/embed/gG96Qa8aG2s"
+title="Educational Video"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen>
+</iframe>
+
+</section>
+
+<section id="contact">
+<h2>Login Form</h2>
+
+<form>
+
+<input type="text" placeholder="Username" required>
+
+<input type="password" placeholder="Password" required>
+
+<button type="submit">Login</button>
+
+<button type="reset">Reset</button>
+
+</form>
+
+</section>
+
+<section id="quiz" class="quiz">
+
+<h2>Quiz: Konsepto ng Kontemporaryong Isyu</h2>
+
+<p>1. Ano ang tumutukoy sa mga pangyayari, paksa, o suliraning nagaganap sa kasalukuyan?</p>
+<label><input type="radio" name="q1"> A. Kasaysayan</label>
+<label><input type="radio" name="q1"> B. Kontemporaryong Isyu</label>
+<label><input type="radio" name="q1"> C. Tradisyon</label>
+<label><input type="radio" name="q1"> D. Kultura</label>
+
+<p>2. Alin sa mga sumusunod ang HINDI kabilang sa mga uri ng kontemporaryong isyu?</p>
+<label><input type="radio" name="q2"> A. Panlipunan</label>
+<label><input type="radio" name="q2"> B. Pangkalusugan</label>
+<label><input type="radio" name="q2"> C. Pangkalakalan</label>
+<label><input type="radio" name="q2"> D. Pang-astronomiya</label>
+
+<p>3. Bakit mahalagang pag-aralan ang kontemporaryong isyu?</p>
+<label><input type="radio" name="q3"> A. Upang maging sikat sa social media</label>
+<label><input type="radio" name="q3"> B. Upang magkaroon ng kamalayan at makatulong sa paglutas ng suliranin</label>
+<label><input type="radio" name="q3"> C. Upang makaiwas sa pag-aaral</label>
+<label><input type="radio" name="q3"> D. Upang dumami ang kaibigan</label>
+
+<p>4. Ano ang tawag sa pangkat ng mga taong sama-samang namumuhay?</p>
+<label><input type="radio" name="q4"> A. Pamayanan</label>
+<label><input type="radio" name="q4"> B. Lipunan</label>
+<label><input type="radio" name="q4"> C. Organisasyon</label>
+<label><input type="radio" name="q4"> D. Bansa</label>
+
+<p>5. Alin ang kabilang sa mga institusyon ng lipunan?</p>
+<label><input type="radio" name="q5"> A. Pamilya at Paaralan</label>
+<label><input type="radio" name="q5"> B. Laro at Musika</label>
+<label><input type="radio" name="q5"> C. Telepono at Sasakyan</label>
+<label><input type="radio" name="q5"> D. Bundok at Ilog</label>
+
+<p>6. Ano ang tawag sa katayuang ibinibigay mula sa kapanganakan?</p>
+<label><input type="radio" name="q6"> A. Achieved Status</label>
+<label><input type="radio" name="q6"> B. Primary Group</label>
+<label><input type="radio" name="q6"> C. Ascribed Status</label>
+<label><input type="radio" name="q6"> D. Secondary Group</label>
+
+<p>7. Ano ang tawag sa paraan ng pamumuhay ng mga tao?</p>
+<label><input type="radio" name="q7"> A. Tradisyon</label>
+<label><input type="radio" name="q7"> B. Kultura</label>
+<label><input type="radio" name="q7"> C. Ekonomiya</label>
+<label><input type="radio" name="q7"> D. Edukasyon</label>
+
+<p>8. Alin ang halimbawa ng materyal na kultura?</p>
+<label><input type="radio" name="q8"> A. Paniniwala</label>
+<label><input type="radio" name="q8"> B. Kaugalian</label>
+<label><input type="radio" name="q8"> C. Gusali at Kagamitan</label>
+<label><input type="radio" name="q8"> D. Pagpapahalaga</label>
+
+<p>9. Alin ang kabilang sa hindi materyal na kultura?</p>
+<label><input type="radio" name="q9"> A. Sasakyan</label>
+<label><input type="radio" name="q9"> B. Cellphone</label>
+<label><input type="radio" name="q9"> C. Paniniwala at Pagpapahalaga</label>
+<label><input type="radio" name="q9"> D. Bahay</label>
+
+<p>10. Ano ang pangunahing layunin ng pag-aaral ng kontemporaryong isyu?</p>
+<label><input type="radio" name="q10"> A. Maging responsable at makiisa sa paglutas ng mga suliranin</label>
+<label><input type="radio" name="q10"> B. Maglaro sa buong araw</label>
+<label><input type="radio" name="q10"> C. Kumita ng maraming pera</label>
+<label><input type="radio" name="q10"> D. Umiwas sa pakikilahok sa komunidad</label>
+
+</section>
+
+<footer>
+<h3>Student Name: Ashley Jillian Duavis</h3>
+<p>Grade & Section: Grade 10 - Mariano Ponce</p>
+<p>Subject: Araling Panlipunan</p>
+<p>School Year: 2026 - 2027</p>
+</footer>
+
+</body>
+  </html>
